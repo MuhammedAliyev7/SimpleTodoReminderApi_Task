@@ -1,0 +1,6 @@
+@SimpleTodoReminderApi_HostAddress = http://localhost:5128
+
+GET {{SimpleTodoReminderApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
